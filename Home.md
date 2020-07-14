@@ -1,6 +1,7 @@
 Página principal del proyecto.
 
 Link de la Biblia de juego: https://drive.google.com/file/d/1hHILmrb131nlLBK8_1Kx68hCyXMTWK71/view?usp=sharing
+Link del Script del juego: https://docs.google.com/document/d/1p5djOKd2GfbrYT58y0lxya0Yn0avl6Ymv5CBY7BLAYQ/edit?usp=sharing
 
 Reglas para las reuniones:
 
