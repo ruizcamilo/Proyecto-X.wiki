@@ -27,4 +27,3 @@ Orden para las reuniones:
 3. Mostrar features nuevas o arregladas (no demorarse)
 4. Hablar sobre qué sigue y cómo deberíamos hacerlo.
 5. Hablar sobre features para el juego o el desarrollo del juego.
-6. (opcional) hablar mierda :D
